@@ -7,6 +7,7 @@ builder.Services.AddControllers();
 builder.Services.AddRouting(options => options.LowercaseUrls = true);
 builder.Services.AddSwaggerDoc();
 builder.Services.AddJwtBearer(builder.Configuration);
+builder.Services.AddCorsPolicy();
 builder.Services.AddSqlServerConfig(builder.Configuration);
 builder.Services.AddMongoDBConfig(builder.Configuration);
 builder.Services.AddDependencyInjectionConfig();
